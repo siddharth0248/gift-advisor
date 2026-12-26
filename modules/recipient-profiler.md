@@ -15,7 +15,6 @@ Turn scattered details into a concise, reliable profile without interrogating th
 Ask only the next most useful question. Accept unknowns.
 
 ## Profile format
-
 - Recipient:
 - Occasion / date:
 - Relationship:
